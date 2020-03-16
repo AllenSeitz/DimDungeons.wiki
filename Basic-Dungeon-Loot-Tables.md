@@ -42,3 +42,28 @@ All loot tables have an equal 1/7 chance.
 |_total_		|	|100|
 
 ## Special Chest Loot Table
+
+|Item	|Quantity	|Weight|
+|-------|---------------|------|
+|Emerald			|8-16	|3|
+|Diamond			|2-6	|3|
+|Sea Lantern			|8-12	|3|
+|Ender Chest			|1	|3|
+|Ghast Tear			|2-4	|3|
+|Dragon’s Breath		|2-4	|3|
+|Enchanted Book	[Mending]	|1	|4|
+|Enchanted Diamond Armor	|1	|4|
+|Enchanted Diamond Helm		|1	|4|
+|Enchanted Diamond Legs		|1	|4|
+|Enchanted Diamond Boots	|1	|4|
+|Enchanted Diamond Pickaxe	|1	|4|
+|Enchanted Diamond Sword	|1	|4|
+|Enchanted Crossbow		|1	|4|
+|Enchanted Bow			|1	|4|
+|Blank Portal Key		|1-2	|8|
+|Portal Crown Block		|1	|5|
+|???				|1	|1|
+|chestbooks_2			|1	|32
+|total				|	|100|
+
+All enchanted items are enchanted at level 30 with treasure enchants possible.
