@@ -37,3 +37,16 @@ Sinking the portal into the ground is a good idea so that you don't have to jump
 Other Stone Brick variants can be used in the build, too. And the only air blocks that matter are the two blocks where the portal will appear.
 
 Now that your portal is formed it is time to start preparing keys!
+
+## Troubleshooting
+
+### Problem: I put my key into the keyhole, but nothing happens. (Same as if I insert a dirt block, even.)
+Solutions:
+* The key is not activated key, but a blank key. Refer to the page on activating keys.
+* The two blocks below the keyhole must be minecraft:air.
+
+### Problem: I put my key into the keyhole, but the portal shatters immediately.
+Solutions:
+* A piece of the portal frame is missing. Check all 9 stone bricks and all 3 special golden blocks.
+* Portals can use mossy, chiseled, and cracked bricks - but not infested ones! Be careful in the creative menu.
+* The key you have is actually an advanced key, which requires an advanced portal frame.
