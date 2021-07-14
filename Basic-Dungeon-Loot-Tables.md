@@ -6,7 +6,7 @@ There are three types of chests in basic dungeons:
 * Obvious Chests. These chests appear in plain sight and usually with a few enemies around. The loot is good but not great.
 * Special Chests. These chests are always guarded by my best traps and puzzles. The loot is fantastic!
 
-In addition there is a 20% chance for any Obvious Chest to be upgraded to a Special Chest. So open every chest!
+In addition there is a 20% chance for any Obvious Chest to be upgraded to a Special Chest. So open every chest! In addition, for each level of luck the player has this chance is boosted by another 20%.
 
 ## Lucky Chest Loot Table
 
@@ -20,7 +20,6 @@ All loot tables have an equal 1/7 chance.
 * minecraft:chests/stronghold_library
 
 ## Obvious Chest Loot Table
-This table rolls 1-2 times, with a bonus roll if you drank the Potion of Luck.
 
 |Item           	|Quantity |Weight|
 |-----------------------|---------|------|
@@ -45,7 +44,6 @@ This table rolls 1-2 times, with a bonus roll if you drank the Potion of Luck.
 |_total_		|	|100|
 
 ## Special Chest Loot Table
-This table rolls 1-2 times, with a bonus roll if you drank the Potion of Luck.
 
 All enchanted items are enchanted at level 30 with treasure enchants possible.
 
@@ -69,7 +67,7 @@ All enchanted items are enchanted at level 30 with treasure enchants possible.
 |Blank Portal Key		|1-2	|8|
 |Portal Crown Block		|1	|5|
 |???				|1	|1|
-|[Books 2]			|1	|32
+|[Books 2]			|1	|32|
 |total				|	|100|
 
 ## Random Starter Kit
