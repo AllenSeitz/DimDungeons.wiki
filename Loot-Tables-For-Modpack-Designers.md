@@ -33,7 +33,7 @@ Here is a list of each sub-loot table, what generally is in them, and where they
 * 'chestbooks_3' - used by chestloot_4. These books multiple enchantments with synergy. For example, the Efficiency V Fortune III book.
 * 'chestbooks_4' - unused.
 
-My concept for the "kit" chests was to give the player a lot of something that they would need a lot of. Food and redstone are self explanatory. The other blocks are all building blocks. I'm assuming that terracotta and glass aren't "overpowered", they just make your base prettier and building more fun! But if you're designing hardcore Gregtech and these items actually are powerful then this is what you should look to change. Or maybe make your own additions to? Maybe you could add kits for other mods?
+My concept for the "kit" chests was to give the player a lot of something that they would need a lot of. Food and redstone are self explanatory. The other blocks are all building blocks. I'm assuming that terracotta and glass aren't "overpowered", they just make your base prettier and building more fun! But if you're designing a hardcore Gregtech pack and these items actually are powerful then this is what you should look to change. Or maybe you could make your own additions too? Maybe you could add kits for other mods?
 
 * 'kit_random' - used by chestloot_1 and chestloot_3. Picks from one of the 5 following "kits" with equal chance.
 * 'kit_food' - has food.
@@ -43,3 +43,7 @@ My concept for the "kit" chests was to give the player a lot of something that t
 * 'kit_wool' - 27 random wool blocks or banners.
 
 Finally there is the loot table trophy_1. This loot table has 1% chance to roll on any of the four chestloot\_ loot tables. It contains only easter egg items. These items have no function and are just for fun.
+
+# Reminder About Weights
+
+I have been using percentages to refer to probabilities in my loot tables. However this is only possible because I made sure that the weights in each of chestloot\_1, 2, 3, and 4 each added up to 100. Once you start adding and removing loot table entries you could have a huge (and accidental) impact on the frequency of other items appearing. In particular make sure that the Portal Crown Block isn't made too rare by your changes.
