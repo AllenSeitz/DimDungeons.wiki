@@ -26,11 +26,20 @@ The specific contents of chestloot_3, chestloot_4, and chestloot_crazy are not d
 
 If you've read this far then you've noticed that every Obvious and Special chest ultimately rolls on chestloot_1/2 for tier 1 dungeons or chestloot_3/4 for advanced dungeons. BUT! Those loot tables also have sub-loot tables! And the reason for this is flexibility and convenience. For example say you want to get rid of all enchanted books. (Maybe you've got Tinker's Construct or a hardmode progression pack?) In that case, if you look in chestloot_1, there is a 32% chance to roll on chestbooks_1. And then chestbooks_1 has 18 different books with various weights in it. So if your goal is to get rid of the books or make books more common then that is one simple loot table entry to modify!
 
-Here is a list of each sub-loot table, what generally is in them, and where they are used. Obviously if you are a modpack designer you could also change either 'chestloot_(tier)_(type).json' or 'chestloot_#' to do anything you want, too.
+Here is a list of each sub-loot table, what generally is in them, and where they are used. Obviously if you are a modpack designer you could also change either 'chestloot\_(tier)\_(type).json' or 'chestloot\_#' to do anything you want, too.
  
 * 'chestbooks_1' - used by chestloot_1. Contains less desirable enchantments and enchantments needed in small amounts. (Infinity, Blast Protection)
 * 'chestbooks_2' - used by both chestloot_2 and chestloot_3. Contains desirable enchantments and enchantments that players need on many items. (Unbreaking, Protection.) As an exception, I took Mending out and put it in chestloot_2 and chestloot_3 directly to make it more common.
 * 'chestbooks_3' - used by chestloot_4. These books multiple enchantments with synergy. For example, the Efficiency V Fortune III book.
 * 'chestbooks_4' - unused.
 
-* 
+My concept for the "kit" chests was to give the player a lot of something that they would need a lot of. Food and redstone are self explanatory. The other blocks are all building blocks. I'm assuming that terracotta and glass aren't "overpowered", they just make your base prettier and building more fun! But if you're designing hardcore Gregtech and these items actually are powerful then this is what you should look to change. Or maybe make your own additions to? Maybe you could add kits for other mods?
+
+* 'kit_random' - used by chestloot_1 and chestloot_3. Picks from one of the 5 following "kits" with equal chance.
+* 'kit_food' - has food.
+* 'kit_redstone' - has redstone parts.
+* 'kit_glass' - 27 random glass blocks and panes of all colors.
+* 'kit_concrete' - 27 random terracotta or concrete blocks.
+* 'kit_wool' - 27 random wool blocks or banners.
+
+Finally there is the loot table trophy_1. This loot table has 1% chance to roll on any of the four chestloot\_ loot tables. It contains only easter egg items. These items have no function and are just for fun.
