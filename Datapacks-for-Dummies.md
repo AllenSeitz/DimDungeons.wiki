@@ -10,13 +10,13 @@ Sometimes players aren't trying to design modpacks; they just have their own han
 
 1) Navigate to your world's save folder in your .minecraft directory. Datapacks exist separately for each world.
 
-![](datapacks_folder.png)
+![](https://github.com/AllenSeitz/DimDungeons/blob/master/wiki/datapacks_folder.png)
 
 2) Inside the /datapacks folder for your world create a new folder called "example".
 
 3) Open the .jar file of the mod that you want to "mod" in a program that handles .zip files such as winzip or 7zip.
 
-![](unzipping_a_mod_1.png)
+![](https://github.com/AllenSeitz/DimDungeons/blob/master/wiki/unzipping_a_mod_1.png)
 
 4) Copy the pack.mcmeta file and the 'data' folder into your "example" folder.
 
@@ -26,7 +26,7 @@ That's all! You just made a datapack. It is strongly encouraged to now delete ev
 
 Enter the data folder and you'll see (probably) two folders named 'minecraft' and 'dimdungeons'. Inside the minecraft folder you can override vanilla minecraft things. For now I'll assume that you're using Dimensional Dungeons as your example. So look inside the dimdungeons folder.
 
-![](unzipping_a_mod_2.png)
+![](https://github.com/AllenSeitz/DimDungeons/blob/master/wiki/unzipping_a_mod_2.png)
 
 Okay, I'm setting you free. Go nuts with a text editor. Want to change my advancements or add new ones? The json format is described on the official-unofficial Minecraft Wiki. Would you like the building dimension to use the sky of the overworld, but have the time locked to night time? Look at the dimension types. 
 
