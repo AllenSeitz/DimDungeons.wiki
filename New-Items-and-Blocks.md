@@ -4,19 +4,19 @@ This page will briefly describe all of the new items and blocks added by Dimensi
 
 ## Bell of Secrets
 
-![](find_secret_bell.png)
+![](https://github.com/AllenSeitz/DimDungeons/blob/master/wiki/find_secret_bell.png)
 
 The Bell of Secrets is a handy item to have on your hotbar in a dimensional dungeon. When used in most rooms it will play a short two note chime. However if the room contains a chest then an extended 8 note chime will play! This is your cue to search the room more thoroughly for a secret chest. This extended chime will play from the direction of the chest itself so you might be able to locate the chest by using stereo sound.
 
 ## Homeward Pearl
 
-![](craft_homeward_pearl)
+![](https://github.com/AllenSeitz/DimDungeons/blob/master/wiki/craft_homeward_pearl.png)
 
 The Homeward Pearl is a consumable item that can only be used once. When used inside of a dungeon it will instantly teleport you back to the entrance, exactly like when you first entered. This item cannot be used outside of the dungeon dimension.
 
 ## Key Inscribing Station
 
-![](find_key_charger.png)
+![](https://github.com/AllenSeitz/DimDungeons/blob/master/wiki/find_key_charger.png)
 
 The Key Inscribing Station is primarily a tool for modpack developers and a convenience item for most players. It can be used in place of an End Portal Frame for activating all types of keys. This might be important if your world lacks end portals! (Such as a skyblock.) In case the Key Inscribing Station is required don't forget to add a custom crafting recipe for it. Because otherwise the Key Inscribing Station is only available as loot inside the dungeons themselves.
 
@@ -26,7 +26,7 @@ Modpack developers might want to do something clever, such as give the Damaged K
 
 ## Personal Dimension Key
 
-![](craft_personal_key.png)
+![](https://github.com/AllenSeitz/DimDungeons/blob/master/wiki/craft_personal_key.png)
 
 The Personal Dimension Key is the key to your own personal pocket dimension! This type of key opens a special portal to an 8x8 chunk (128 block square) island in a void world where you are free to build whatever you like. This dimension is separate from the dungeon dimension so rules about block protection do not apply.
 
@@ -34,7 +34,7 @@ Which void island a key will lead to is determined at the moment the Blank Perso
 
 ## Teleporter Hub Keys
 
-![](find_hub_key.png)
+![](https://github.com/AllenSeitz/DimDungeons/blob/master/wiki/find_hub_key.png)
 
 The Teleporter Hub Key is a powerful reward exclusive to advanced dungeons. (Unless your modpack has changed this of course.) Think of teleporter hubs as one-room dungeons, with no mobs or treasure, and 8 entrances.
 
