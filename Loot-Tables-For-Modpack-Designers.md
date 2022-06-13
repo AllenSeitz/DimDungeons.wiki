@@ -2,9 +2,9 @@
 
 Dimensional Dungeons uses separate loot tables for each of the two tiers of dungeons currently implemented. Many of these loot tables load other loot tables to make them easier to modify and for better organization.
 
-There are three types of chests in Dimensional Dungeons: obvious/tier 1 chests, special/tier 2 chests, and lucky chests. Obvious chests appear in plain sight and have slightly worse loot than special chests. Special chests usually require solving a puzzle, parkour, or combat, and therefore have better loot. And finally lucky chests are bit of a wild card. Lucky chests can be hidden or in plain sight, but 70% of the time they are replaced with an air block. By default I have the lucky chests set to roll on one of several hand picked vanilla loot tables.
+There are three types of chests in Dimensional Dungeons: obvious chests, special chests, and lucky chests. Obvious chests appear in plain sight and have slightly worse loot than special chests. Special chests usually require solving a puzzle, parkour, or combat, and therefore have better loot. And finally lucky chests are bit of a wild card. Lucky chests can be hidden or in plain sight, but 70% of the time they are replaced with an air block when they spawn. By default I have the lucky chests set to roll on one of several hand picked vanilla loot tables.
 
-A feature that I need to document better (perhaps in those advice dispensers) is that luck does matter. Any obvious chest has a 20% chance of being upgraded to a special chest and this chance goes up with higher levels of luck.
+Luck matters when opening obvious chests. Any obvious chest has a 20% chance of being upgraded to a special chest and this chance goes up with higher levels of luck.
 
 # Basic Dungeons
 
@@ -20,11 +20,11 @@ The specific contents of chestloot_1, chestloot_2, and chestloot_lucky are docum
 * Special Chests use 'chestloot_advanced_hard' which points to 'chestloot_4' directly.
 * Lucky Chests use 'chestloot_crazy' which is similar to chestloot_lucky but it can sometimes give you an End City or Buried Treasure chest!
 
-The specific contents of chestloot_3, chestloot_4, and chestloot_crazy are not documented on this wiki yet. (TODO: do this.)
+The specific contents of chestloot_3, chestloot_4, and chestloot_crazy are not documented on [this] wiki page.
 
 # Helper Loot Tables
 
-If you've read this far then you've noticed that every Obvious and Special chest ultimately rolls on chestloot_1/2 for tier 1 dungeons or chestloot_3/4 for advanced dungeons. BUT! Those loot tables also have sub-loot tables! And the reason for this is flexibility and convenience. For example say you want to get rid of all enchanted books. (Maybe you've got Tinker's Construct or a hardmode progression pack?) In that case, if you look in chestloot_1, there is a 32% chance to roll on chestbooks_1. And then chestbooks_1 has 18 different books with various weights in it. So if your goal is to get rid of the books or make books more common then that is one simple loot table entry to modify!
+If you've read this far then you've noticed that every Obvious and Special chest ultimately rolls on a loot table whose name starts with "chestloot_". BUT! Those loot tables also have sub-loot tables! And the reason for this is flexibility and convenience. For example say you want to get rid of all enchanted books. (Maybe you've got Tinker's Construct or a hardmode progression pack?) In that case, if you look in chestloot_1, there is a 32% chance to roll on chestbooks_1. And then chestbooks_1 has 18 different books with various weights in it. So if your goal is to get rid of the books or make books more common then that is one simple loot table entry to modify!
 
 Here is a list of each sub-loot table, what generally is in them, and where they are used. Obviously if you are a modpack designer you could also change either 'chestloot\_(tier)\_(type).json' or 'chestloot\_#' to do anything you want, too.
  
