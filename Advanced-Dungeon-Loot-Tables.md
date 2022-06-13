@@ -81,7 +81,7 @@ All 5 starter kits appear with equal probability.
 * Glass Starter Kit: the chest is randomly filled with all 16 colors of glass blocks and panes. Looks pretty.
 
 ## Books 2
-This loot table also appears in basic dungeons. However in basic dungeons "Books 2" is used in special chests. In advanced dungeons this loot table is used in obvious chests and you will find many more books from this list!
+This loot table also appears in the special chests of basic dungeons, but it appears more commonly in the obvious chests of advanced dungeons!
 
 Note that the Mending enchantment appears outside of this loot table, and at TWICE the probability.
 
@@ -110,7 +110,21 @@ This loot table is exclusive to special chests in advanced dungeons. It contains
 
 |Enchanted Book |Weight|
 |---------------|------|
-
+|Mending + Unbreaking III|4|
+|Silk Touch + Unbreaking III|2|
+|Efficiency V + Fortune III|2|
+|Protection IV + Featherfalling IV|2|
+|Respiration III + Aqua Affinity|2|
+|Protection IV + Thorns III|2|
+|Efficiency V + Sharpness V|2|
+|Power V + Mending|2|
+|Power V + Infinity|2|
+|Quick Charge III + Piercing IV|2|
+|Quick Charge III + Multishot|2|
+|Impaling V + Loyalty III|2|
+|Impaling V + Riptide III|2|
+|Sharpness V + Looting III|2|
+|Sharpness V + Sweeping Edge III|2|
 |total	|32|
 
 ## ???
