@@ -16,7 +16,11 @@ Basically, find a Stronghold, and use the key on the top of an End Portal Frame.
 
 Hooray! This key is now your ticket to adventure! Go back to your portal frame and place the key in the keyhole. If everything is correct then a golden dungeon portal should appear. If the frame was not built correctly then the portal will shatter immediately.
 
-Note that portals can only be opened from The Overworld. And that when you leave a dungeon you will be sent back to your respawn position in The Overworld. (This is usually your bed.)
+![A successful portal.](https://github.com/AllenSeitz/DimDungeons/blob/master/wiki/portal_open.png)
+
+Dungeon portals can be built and opened in any dimension. And when you return you'll be sent back to the block in front of the portal frame that your key was last inserted into. (Even if the portal is destroyed.)
+
+In multiplayer this can lead to "fun" interactions. Maybe your friends find it "fun" to cover your portal in lava while you're away? Or maybe they'll steal your key and move it to a portal frame in their base, causing you to emerge there instead? Hopefully you have nice friends.
 
 ## Has This Ever Happened To You?
 
@@ -28,8 +32,10 @@ No problem! After all, Eyes of Ender are known to be fragile things that break a
 
 ![Eureka!](https://github.com/AllenSeitz/DimDungeons/blob/master/wiki/remove_eye2.png)
 
-The eye will break and the End Portal Frame will be empty again! This will not 'close' the portal as you can see. Furthermore if someone has griefed your end portal, perhaps with Blood Magic or merely a water bucket, then this technique can be used to regenerate the 3x3 portal. What a value!
+The eye will break and the End Portal Frame will be empty again! This will not 'close' the portal as you can see. Furthermore if someone has griefed your end portal, perhaps with Blood Magic or a water bucket, then this technique can be used to regenerate the 3x3 portal. What a value!
 
 ## Reusing Keys
 
-Keys can only be written to once. However keys are absolutely reusable! If you find a dungeon that is worth visiting more than once be sure to save that key somewhere in your base. A named key will always consistently take you back to the same dungeon.
+Keys can only be written to once. However keys are absolutely reusable! If you find a dungeon that is worth visiting more than once then be sure to save that key somewhere in your base. Each key will always consistently take you back to the same dungeon.
+
+By the way, you can safely rename keys on an anvil without affecting their destination. The unique coordinates for each dungeon are saved as NBT on the key itself when the key is activated and will never change.
