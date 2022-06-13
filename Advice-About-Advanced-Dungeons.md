@@ -4,7 +4,7 @@ Advanced dungeons are exactly what they sound like. Bigger layouts, tougher mons
 
 ## Finding Keys To Advanced Dungeons
 
-While exploring basic dungeons you might find a Portal Keystone Block with an item in it. Take it! The item inside should be an advanced key, with a different naming convention and a different color. This is the only way to obtain advanced dungeon keys. They must be found!
+While exploring basic dungeons you might find a portal frame with an item in it. Take it! The item inside is an advanced key and it should look very different from your other keys. This is the only way to obtain advanced dungeon keys. They must be found!
 
 ## Traveling To Advanced Dungeons
 
@@ -22,4 +22,4 @@ No no no! Your advanced portal frame should be the pride of your base! You had t
 
 ![That's more like it!](https://github.com/AllenSeitz/DimDungeons/blob/master/wiki/advanced_portal_build2.png)
 
-That's more like it! Dimensional Dungeons won't end here. Someday there will be greater challenges ahead. But for now, you've reached the peak.
+That's more like it! Dimensional Dungeons won't end here. Someday there will be greater challenges ahead. But for now you've reached the peak.
