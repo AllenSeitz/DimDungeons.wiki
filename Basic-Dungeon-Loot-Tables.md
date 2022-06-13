@@ -23,8 +23,8 @@ All loot tables have an equal 1/7 chance.
 
 |Item           	|Quantity |Weight|
 |-----------------------|---------|------|
-|Iron Ore		|16-24  |3|
-|Gold Ore		|16-24	|3|
+|Block of Raw Copper	|2-4    |3|
+|Block of Raw Gold	|2-4	|3|
 |Glowstone		|8-12	|3|
 |Obsidian		|8-12	|3|
 |Nether Quartz		|16-24	|3|
@@ -32,7 +32,7 @@ All loot tables have an equal 1/7 chance.
 |Potion of Luck		|1-2	|3|
 |Potion of Healing II	|2-4	|3|
 |Potion of Swiftness II	|1-2	|3|
-|Magma Cream		|2-4	|3|
+|Homeward Pearl		|1-3	|3|
 |Firework Rocket	|24-40	|3|
 |Blank Map		|1-2	|3|
 |Slimeball		|8-12	|3|
@@ -56,15 +56,17 @@ All enchanted items are enchanted at level 30 with treasure enchants possible.
 |Ghast Tear			|2-4	|3|
 |Dragon’s Breath		|2-4	|3|
 |Enchanted Book	[Mending]	|1	|4|
-|Enchanted Diamond Armor	|1	|4|
-|Enchanted Diamond Helm		|1	|4|
-|Enchanted Diamond Legs		|1	|4|
-|Enchanted Diamond Boots	|1	|4|
+|Enchanted Diamond Armor	|1	|3|
+|Enchanted Diamond Helm		|1	|3|
+|Enchanted Diamond Legs		|1	|3|
+|Enchanted Diamond Boots	|1	|3|
 |Enchanted Diamond Pickaxe	|1	|4|
-|Enchanted Diamond Sword	|1	|4|
-|Enchanted Crossbow		|1	|4|
-|Enchanted Bow			|1	|4|
-|Blank Portal Key		|1-2	|8|
+|Enchanted Diamond Sword	|1	|3|
+|Enchanted Crossbow		|1	|3|
+|Enchanted Bow			|1	|3|
+|Blank Portal Key		|1-1	|7|
+|Bell of Secrets		|1	|4|
+|Key Inscribing Station		|1	|4|
 |Portal Crown Block		|1	|5|
 |???				|1	|1|
 |[Books 2]			|1	|32|
