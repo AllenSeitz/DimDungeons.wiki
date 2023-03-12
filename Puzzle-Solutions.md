@@ -58,7 +58,7 @@ Just a mundane room. But if you take the detour with the enemy in it, look up!
 
 Exclusive to advanced dungeons, in this room, there is a chance for the "advice dispenser" to instead shoot a fire charge and burn away the bookcase. In the hidden room that is revealed press the buttons multiple times to find splash potions of healing and open the path to this treasure room.
 
-# Spruce Room (Dead End 6)
+## Spruce Room (Dead End 6)
 
 ![deadend_6](https://user-images.githubusercontent.com/4514349/224523344-1b29331c-3e76-470a-a29e-78aaffabba8d.png)
 
@@ -111,4 +111,109 @@ Naturally, there is a secret passage in the back of the fireplace.
 ![honeyfall_1](https://user-images.githubusercontent.com/4514349/224523695-96be621d-cbbf-4f24-9d45-042e577c7a02.png)
 
 Going down isn't so bad.
+
+## Jukebox 3
+
+![juke_3](https://user-images.githubusercontent.com/4514349/224523761-52e01e27-adeb-45af-ae77-5f9cf0432d70.png)
+
+Bring a music disc! If the room has a chest then it will always be visible.
+
+## Large Archery
+
+![large_archery](https://user-images.githubusercontent.com/4514349/224523786-fa94c347-af50-4967-b14e-ed508a4c7d90.png)
+
+Shoot the target block while standing on the pressure plate. You can cheese this room with multiplayer or an armor stand.
+
+## Large Bricks
+
+![large_bricks](https://user-images.githubusercontent.com/4514349/224523813-515e5f1e-d1da-4912-8b23-0129975b1793.png)
+
+Throw an Ender Pearl up on top of the pictured wall, in the corner.
+
+## Large Hallways
+
+![large_hallways](https://user-images.githubusercontent.com/4514349/224523845-689a90bc-8788-4f57-a1c9-d50e2bc5984b.png)
+
+On the lava side, fish in the lava. On the ice side, press both buttons (quickly) while dodging the tripwires.
+
+## Library
+
+![library_end](https://user-images.githubusercontent.com/4514349/224523874-24a8f0b0-a2d0-4eb9-bd4c-443479052cd0.png)
+
+Look for 3 buttons to reveal a treasure room. No amount of fire will help. (And may make the puzzle impossible.)
+
+## Magic Puzzle 1 (Igloo)
+
+![magicpuzzle_1](https://user-images.githubusercontent.com/4514349/224523897-34b752de-83d5-4252-816f-db91b1306e3f.png)
+
+The magic words are: Frost Walker.
+
+## Magic Puzzle 2 (Soul Sand)
+
+![magicpuzzle_2](https://user-images.githubusercontent.com/4514349/224523910-b41aacf2-1abc-4225-ba1f-8413f16ec37d.png)
+
+The magic words are: Soul Speed. (Or any other form of pressure plate cheese.)
+
+## Maze Not Found 3
+
+![mazenotfound_3](https://user-images.githubusercontent.com/4514349/224523937-296d9288-7af3-4ac8-816d-921eb8d223c4.png)
+
+If it looks like a straight through hallway then there is redstone hiding a chest on one of the sides.
+
+## Moo Hall 1
+
+![moohall_1](https://user-images.githubusercontent.com/4514349/224524008-09baed81-22f5-4d3d-a99c-5a9b2a49cdd1.png)
+
+A lucky chest may spawn up here.
+
+## Moo Hall 2
+
+![moonhall_2](https://user-images.githubusercontent.com/4514349/224524004-8564973e-cb6b-45bf-8694-b567ff4e3e48.png)
+
+If a pressure plate appears here then lure or push mob onto it. Look for a chest on the other side of the room.
+
+## Threeway 5
+
+![morethree_5](https://user-images.githubusercontent.com/4514349/224524057-b57953fe-f7f4-48c2-a0f1-aff3f7cbe0d2.png)
+
+Throw a Pearl up there.
+
+## Redstone Ore 4
+
+![redore_4](https://user-images.githubusercontent.com/4514349/224524081-a4d44bb9-9813-46a7-bd41-6200d2113098.png)
+
+If you see redstone particles appearing through the carpet then try running laps around the room.
+
+## Red Sand 4
+
+![redsand_4](https://user-images.githubusercontent.com/4514349/224524154-7f6448a5-6d36-4d40-9144-c3d63883a868.png)
+
+Keep hitting the pressure plates until a chest appears. (It takes awhile.)
+
+## Fence 1
+
+![redspuzzle_1](https://user-images.githubusercontent.com/4514349/224524168-be55b120-ef44-4326-bbc0-81311241c924.png)
+
+Throw an Ender Pearl through the fence.
+
+## Fence 2
+
+![redspuzzle_2](https://user-images.githubusercontent.com/4514349/224524180-c0e477a9-36ae-4123-9de9-a552647db246.png)
+
+If the gap in the fence is closed then go swimming in the lava. With fire immunity of course.
+
+## Dizzy Minecart
+
+![redspuzzle_3](https://user-images.githubusercontent.com/4514349/224524247-2de1de49-0bd7-42c5-8e14-e90d53aeba24.png)
+
+Flip all 4 levers from the safety of the minecart. Frost Walker also works lol.
+
+## Redstone Puzzle 4
+
+![redspuzzle_4](https://user-images.githubusercontent.com/4514349/224524269-ecb50e60-2493-4111-b066-ead5a26b6fb2.png)
+
+Up up down down left right left right. This easily guessable password is provided in three places:
+- in the in-game guidebook
+- explicitly written on a lectern in the "false spawner" room
+- subtly hinted at by the walls
 
