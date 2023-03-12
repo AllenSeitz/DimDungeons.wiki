@@ -217,3 +217,40 @@ Up up down down left right left right. This easily guessable password is provide
 - explicitly written on a lectern in the "false spawner" room
 - subtly hinted at by the walls
 
+## SKull Corner 1
+
+![skullcorner_1](https://user-images.githubusercontent.com/4514349/224524545-d3850754-5a6d-45df-8b3d-86cf539cd5e4.png)
+
+In basic dungeons the solution is to throw a pearl through the pictured banner. A bonus chest can be obtained by spinning a certain skull in a full circle. (The skull that you need to spin is near the corner.)
+
+## Skull Corner 2
+
+![skullcorner_2](https://user-images.githubusercontent.com/4514349/224524613-c2ab9c83-bfbf-4621-9798-57b95cae028e.png)
+
+In advanced dungeons a Trident enchanted with Loyalty is required. Throw the trident into an adjacent room then dodge around the corner. The returning trident will clip through the will and hit inaccessible tripwires! This will open a door into the floor that leads to treasure.
+
+## Slot Machine
+
+![slotmachine_1](https://user-images.githubusercontent.com/4514349/224524680-3b16e7a8-0bc2-4b15-9388-aee2b4c203fe.png)
+
+If you shoot an arrow into a button then it will keep that button held down. Use the buttons to "freeze" reels 1 and 3 to make the jackpot easier to obtain.
+
+## Speed Puzzle 1 and 2
+
+![speedpuzzle_1](https://user-images.githubusercontent.com/4514349/224524718-2816e4e5-b513-4032-ab56-d61867748c37.png)
+
+50/50 chance of two very different possibilities. In the first, pressing a button will reveal 4 levers - but only for a split second. You must dash from the button to those levers. If you press the button too many times however then the chest will become permanently unobtainable. (Denoted by a red 'X'.)
+
+In the second version of this room a miniboss mob will spawn. The chest will then become accessible for only 3 seconds about 12 seconds later.
+
+## T-Shaped Room 2
+
+![tetris_2](https://user-images.githubusercontent.com/4514349/224524851-386417bc-09d8-4d3a-aff3-591edb60f1e6.png)
+
+There are 3 variations of this room. If the mural looks like it could form a "tetris" then look for buttons on the roof.
+
+## Yin Yang Room
+
+![yingyang_1](https://user-images.githubusercontent.com/4514349/224524882-7501e892-f23d-4c94-b7f3-0b7961e4a1c7.png)
+
+Jump into the lava pool that intersects the Wither Skulls and Wither Roses. (Fire protection is not needed.)
