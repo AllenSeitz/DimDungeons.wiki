@@ -2,7 +2,8 @@
 
 ![beacon_3 solution](https://user-images.githubusercontent.com/4514349/224522232-3f725dcf-ce2d-43f5-a676-87528d5a288a.png)
 
-Follow the colored arrows. Push the blocks to complete the two beacons. As of the most recent patch the puzzle is always the same.
+Follow the colored arrows. Push the blocks to complete the two beacons.
+As of the most recent patch the puzzle is always the same.
 
 ## Trapped Chest 1
 
