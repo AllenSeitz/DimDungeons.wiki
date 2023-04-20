@@ -266,7 +266,7 @@ A chest is hidden in the corner. But the portal will send you back to the start.
 
 ![portal_puzzle_2](https://user-images.githubusercontent.com/4514349/233259323-94ad76e5-0714-44c8-9e25-434308f569a7.png)
 
-A chest is hidden in a crazy cube of return portals. You can't throw an Ender Pearl here because there is nothing for the pearl to collide with. (That won't just immediately teleport you out.) _Instead row a boat into massive portal._ Trust me.
+A chest is hidden in a crazy cube of return portals. You can't throw an Ender Pearl here because there is nothing for the pearl to collide with. (That won't just immediately teleport you out.) _Instead row a boat into the massive portal._ Trust me.
 
 ## Farmland Puzzle
 
