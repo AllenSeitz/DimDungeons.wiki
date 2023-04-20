@@ -255,3 +255,21 @@ There are 3 variations of this room. If the mural looks like it could form a "te
 ![yingyang_1](https://user-images.githubusercontent.com/4514349/224524882-7501e892-f23d-4c94-b7f3-0b7961e4a1c7.png)
 
 Jump into the lava pool that intersects the Wither Skulls and Wither Roses. (Fire protection is not needed.)
+
+## Portal Puzzle 1
+
+![portal_puzzle_1](https://user-images.githubusercontent.com/4514349/233259186-6766d972-925e-4e4a-8d6d-17bba77a9928.png)
+
+A chest is hidden in the corner. But the portal will send you back to the start. (Which may be useful.) Cross the portal by throwing an Ender Pearl through it.
+
+## Portal Puzzle 2
+
+![portal_puzzle_2](https://user-images.githubusercontent.com/4514349/233259323-94ad76e5-0714-44c8-9e25-434308f569a7.png)
+
+A chest is hidden in a crazy cube of return portals. You can't throw an Ender Pearl here because there is nothing for the pearl to collide with. (That won't just immediately teleport you out.) _Instead row a boat into massive portal._ Trust me.
+
+## Farmland Puzzle
+
+![farmland_puzzle_1](https://user-images.githubusercontent.com/4514349/233259655-39c48c29-2e83-4808-8818-cc7410495410.png)
+
+Trample the bit of farmland next to the poppy. Jumping from the nearby stone slab will work. If you are playing in a modpack that disables crop trampling then forget I said anything. :) This is just a nice 4-way room with a bunch of flowers. Carry on!
