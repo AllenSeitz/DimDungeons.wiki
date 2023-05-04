@@ -77,9 +77,11 @@ If you are building a custom theme then you can be flexible about the doorway re
 The best way to convey the requirements of room building is through pictures and an example room. The base rooms provided by DimDungeons have an unused template room for exactly this purpose: **dimdungeons:basic_template**. It is recommended that you create a new superflat world and load this structure as your first step towards building new rooms.
 
 To use KubeJS, the following file-path is required:
+
 `.minecraft/kubejs/data/nameofpackage/nameofstruct.nbt -> nameofpackage:nameofstruct`
 
 ![image](https://user-images.githubusercontent.com/4514349/236085264-e36a445b-9392-4a85-becf-9135f465ba76.png)
+
 _Template Room: Doors should remain where they are placed here, which is in the center of the chunk. To make other room shapes besides a 4-way intersection these doors can be walled off. The map on the roof is made out of red concrete and is visible if the player uses a vanilla blank map!_
 
 ## Entrance Rooms
@@ -91,19 +93,24 @@ Entrance rooms have extra specific requirements. First, there must be a return p
 The return portal should be built of 6 data blocks in _exactly_ that spot and have "ReturnPortal" defined in the data field. **(You can change a structure block to a data block by holding alt when clicking the load/save/corner button).**
 
 ![image](https://user-images.githubusercontent.com/4514349/236104788-29ad0422-5920-425c-9fc8-60e3acff1cec.png)
+
 _Example image of changing a structure block into a data block._
 
 Additionally, the roof should have the entrance marked with a fancy arrow. (Again - for the map.) All of these requirements can be met automatically by using `dimdungeons:entrance_1` as your template instead. Just load that room, break and rebuild anything that isn't the roof or the return portal, and re-save it.
 
 ![image](https://user-images.githubusercontent.com/4514349/236105021-fed3c3f1-2094-4e26-b77b-b5d3d191f116.png)
+
 _Example of an entrance room with only the blocks you should leave unbroken._
 
 ## Fourway Room
 
-There's not much to say about these rooms. They can be rotated, though, so plan on that. Rotating them won't affect which doors are available of course, but if the room isn't symmetrical. A good example room is dimdungeons:combat_3.
+There's not much to say about these rooms. They can still be rotated, though, so plan on that. A good example room is dimdungeons:combat_3.
 ![image](https://user-images.githubusercontent.com/4514349/236105574-9d19a54a-1a0c-47be-ad94-a68033583818.png)
+
 _Room combat_3._
+
 ![image](https://user-images.githubusercontent.com/4514349/236105773-49a7876e-c0a0-42d9-a15e-d20d020d4fbb.png)
+
 _For reference, what these rooms look like on the outside. This is my building world._
 
 ## Threeway Room
@@ -134,20 +141,20 @@ The spawner room in particular intentionally changes the typical roof concrete p
 
 Several rooms use data blocks to spawn mobs or make changes to a structure after it is built. Surprisingly, this is a vanilla feature, even though only Mojang is able to fully utilize it without mods. For example, the treasure chests in Ocean Ruins and Shulkers in End Cities are placed with data blocks. You cannot define your own data blocks but you can use these data blocks that I have implemented for you.
 
-ReturnPortal - Must be used in entrance rooms. (And exclusively in entrance rooms.)
-BackToEntrance - Creates a teleporter that sends the player back to the entrance room just like a Homeward Pearl.
-FortuneTeller - Place above a Dispenser. First inserts a random written book into that Dispenser, then becomes stone_brick.
-ChestLoot1 - Place above a Chest. Sets the loot table to either chests/chestloot_basic_easy or chests/chestloot_advanced_easy.
-ChestLoot2 - Place above a Chest. Sets the loot table to either chests/chestloot_basic_hard or chests/chestloot_advanced_hard.
-Use the ChestLoot data blocks for rooms that appear in both tier 1 and tier 2 dungeons to ensure they get the correct loot.
-Otherwise you can place chests with whatever loot table you want directly set on the block entity NBT.
-ChestLootKit - Place above a Chest. Sets the loot table to chests/kit_random.
-ChestLootLucky - Place above a Chest. 30% chance to set the loot table to chests/chestloot_lucky. 70% chance to erase the chest instead.
-In other words, you're lucky if you see this chest. It's meant to add a little variance to the chest positions.
-The lucky chests by default roll from desirable vanilla loot tables. Advanced dungeons use chests/chestloot_crazy instead.
-PlaceL2Key - Place above a Portal Keyhole Block. Inserts a blank tier 2 key in that keyhole. (In older versions it was activated.)
-SummonEnemy1 - Places an entity from the first entity list. (In the config.)
-SummonEnemy2 - Places an entity from the second entity list. (In the config.)
-SummonWitch - Places a Witch.
-SummonEnderman - Places an Enderman.
-SummonWaterEnemy - Places a Guardian.
+* ReturnPortal - Must be used in entrance rooms. (And exclusively in entrance rooms.)
+* BackToEntrance - Creates a teleporter that sends the player back to the entrance room just like a Homeward Pearl.
+* FortuneTeller - Place above a Dispenser. First inserts a random written book into that Dispenser, then becomes stone_brick.
+* ChestLoot1 - Place above a Chest. Sets the loot table to either chests/chestloot_basic_easy or chests/chestloot_advanced_easy.
+* ChestLoot2 - Place above a Chest. Sets the loot table to either chests/chestloot_basic_hard or chests/chestloot_advanced_hard.
+** Use the ChestLoot data blocks for rooms that appear in both tier 1 and tier 2 dungeons to ensure they get the correct loot.
+** Otherwise you can place chests with whatever loot table you want directly set on the block entity NBT.
+* ChestLootKit - Place above a Chest. Sets the loot table to chests/kit_random.
+* ChestLootLucky - Place above a Chest. 30% chance to set the loot table to chests/chestloot_lucky. 70% chance to erase the chest instead.
+** In other words, you're lucky if you see this chest. It's meant to add a little variance to the chest positions.
+* The lucky chests by default roll from desirable vanilla loot tables. Advanced dungeons use chests/chestloot_crazy instead.
+* PlaceL2Key - Place above a Portal Keyhole Block. Inserts a blank tier 2 key in that keyhole. (In older versions it was activated.)
+* SummonEnemy1 - Places an entity from the first entity list. (In the config.)
+* SummonEnemy2 - Places an entity from the second entity list. (In the config.)
+* SummonWitch - Places a Witch.
+* SummonEnderman - Places an Enderman.
+* SummonWaterEnemy - Places a Guardian.
