@@ -1,4 +1,4 @@
-Documentation by Kel and Catastrophe. Thank you!
+Documentation by Kel and Catastrophe. Thank you Kel!
 
 # Config Settings
 
@@ -47,3 +47,18 @@ There are also config settings to scale the HP and damage of any enemy spawned b
 Finally there is one other important variable for the number of themes used.
 `numberOfThemes = 3`
 This variable is out of place in this section, sorry. But it is very important for knowing which themes are used and which are unused, since the config leaves room for up to 99 themes.
+
+## Theme Sets
+
+There are a maximum of 99 themes available which are pre-defined in the config file. Themes 4 through 99 are blank and are free for use by pack devs. If you want to replace an existing theme be aware that theme #2 (the desert) has hardcoded properties and will not behave like the others. It is recommended to only create new themes.
+
+Translation strings for theme numbers beyond 4 can be added to Minecraft's lang files as usual.
+
+The theme selectors are the same as the selectors from the tiered dungeons, just with different naming schemes. There is an additional variable to change, **themeDungeonSizeN**, where N is the theme number. This defines how many rooms the theme dungeon should generate, not including the entrance. So, a room size of 0 will just be a single entrance room. The dungeon will always generate an entrance, so one is always needed. (In fact, if there is no valid entrance for the dungeon to make, it will just not generate at all.)
+ 
+**Changes made to the config require a full restart to take effect!**
+
+**Changes made to a structure only require a /reload command to take effect!**
+
+# Designing New Rooms
+
