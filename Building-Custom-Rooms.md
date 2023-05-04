@@ -137,6 +137,10 @@ The one single door must be on the south side of the room. In addition, the roof
 
 The spawner room in particular intentionally changes the typical roof concrete patterns in order to place extra information on the map!
 
+## Large Rooms
+
+TODO
+
 ## Data Blocks
 
 Several rooms use data blocks to spawn mobs or make changes to a structure after it is built. Surprisingly, this is a vanilla feature, even though only Mojang is able to fully utilize it without mods. For example, the treasure chests in Ocean Ruins and Shulkers in End Cities are placed with data blocks. You cannot define your own data blocks but you can use these data blocks that I have implemented for you.
@@ -158,3 +162,42 @@ Several rooms use data blocks to spawn mobs or make changes to a structure after
 * SummonWitch - Places a Witch.
 * SummonEnderman - Places an Enderman.
 * SummonWaterEnemy - Places a Guardian.
+
+# Dimensional Dungeons Hacks
+
+## One-Room Dungeon
+
+It is possible to use a larger structure as the only ‘room’ in a dungeon. The portal placement requirements still apply, and the room is expanded as below:
+
+![image](https://user-images.githubusercontent.com/4514349/236116487-89b30b9e-1a48-46ff-b044-35a3578b6b84.png)
+
+More space is added to the positive X and Z directions. The theme config needs to be defined as follows:
+
+> #Settings for Boss Theme
+> [dungeonThemeN]
+>     themeEntrancesN = [["package:bossroom"]]
+>     themeFourwaysN = [["package:emptyzero"]]
+>     themeThreewaysN = [["package:emptyzero"]]
+>     themeHallwaysN = [["package:emptyzero"]]
+>     themeCornersN = [["package:emptyzero"]]
+>     themeEndsN = [["package:emptyzero"]]
+>     themeEnemySet1_N = []
+>     themeEnemySet2_N = []
+>     themeEnemyHealthScalingN = 1.0
+>     themeDungeonSizeN = 0
+
+Where emptyzero is a blank 0x0x0 structure. It is recommended to place walls on the edge of the structure to prevent players from falling off into the void.
+
+## Tall Rooms
+
+Even in tiered dungeons where most rooms are 16x13x16, rooms can still be made "tall". Just make sure the doorways are still where they should be on "the lower floor".
+
+![image](https://user-images.githubusercontent.com/4514349/236117535-7d9909a3-ea1f-41fc-838d-46f43d08644b.png)
+
+## Crafting and Looting Keys to Specific Themes
+
+Theme keys are defined under the item ID: `dimdungeons:item_blank_theme_key`
+
+When providing a new key to a player from a crafting recipe, the `theme` NBT value needs to be set to the desired theme number. It will then need to be activated as usual. It will always activate to the set theme.
+
+![image](https://user-images.githubusercontent.com/4514349/236117965-17743f0d-3977-4814-9677-45de3121798b.png) ![image](https://user-images.githubusercontent.com/4514349/236117975-de30816d-4ddf-42fa-9353-0b186f3cca31.png)
