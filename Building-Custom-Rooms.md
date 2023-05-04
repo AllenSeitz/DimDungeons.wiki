@@ -146,13 +146,13 @@ Several rooms use data blocks to spawn mobs or make changes to a structure after
 * FortuneTeller - Place above a Dispenser. First inserts a random written book into that Dispenser, then becomes stone_brick.
 * ChestLoot1 - Place above a Chest. Sets the loot table to either chests/chestloot_basic_easy or chests/chestloot_advanced_easy.
 * ChestLoot2 - Place above a Chest. Sets the loot table to either chests/chestloot_basic_hard or chests/chestloot_advanced_hard.
-* * Use the ChestLoot data blocks for rooms that appear in both tier 1 and tier 2 dungeons to ensure they get the correct loot.
+* * Use these data blocks for rooms that appear in both tier 1 and tier 2 dungeons to ensure they get the correct loot.
 * * Otherwise you can place chests with whatever loot table you want directly set on the block entity NBT.
 * ChestLootKit - Place above a Chest. Sets the loot table to chests/kit_random.
 * ChestLootLucky - Place above a Chest. 30% chance to set the loot table to chests/chestloot_lucky. 70% chance to erase the chest instead.
 * * In other words, you're lucky if you see this chest. It's meant to add a little variance to the chest positions.
-* The lucky chests by default roll from desirable vanilla loot tables. Advanced dungeons use chests/chestloot_crazy instead.
-* PlaceL2Key - Place above a Portal Keyhole Block. Inserts a blank tier 2 key in that keyhole. (In older versions it was activated.)
+* * The lucky chests by default roll from desirable vanilla loot tables. Advanced dungeons use chests/chestloot_crazy instead.
+* PlaceL2Key - Place above a Portal Keyhole Block. Inserts a blank tier 2 key in that keyhole.
 * SummonEnemy1 - Places an entity from the first entity list. (In the config.)
 * SummonEnemy2 - Places an entity from the second entity list. (In the config.)
 * SummonWitch - Places a Witch.
