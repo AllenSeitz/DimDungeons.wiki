@@ -1,12 +1,18 @@
 Documentation by Kel and Catastrophe. Thank you Kel!
 
-# Config Settings
+Implementing custom rooms is a job that requires two steps:
+* Actually building the new rooms!
+* Editing the config to include your new work.
 
-## Room Sets
+Explaining the config changes first will also help explain how the mod works.
+
+# Config Settings
 
 All configs related to custom rooms are in the located in the common config. The name of this file will be dimdungeons-common-r174.toml (or whatever the latest version is) and it will be found in the same /config folder as the client config.
 
-This config has separate sections corresponding to the dungeon types. The two tiers of dungeons are referred to in the config as basic and advanced. These are defined with the [roomsTier1] and [roomsTier2] selectors. Each selector has a list of room types and the valid rooms that can spawn in them (defined as structure blocks). The format is as follows:
+## Room Sets
+
+This config has separate sections corresponding to the dungeon types. The two tiers of dungeons are referred to in the config as basic and advanced. These are defined with the [roomsTier1] and [roomsTier2] selectors. Each selector has a list of room types and the valid rooms that can spawn in them. (Which you will build with structure blocks.) The format is as follows:
 
 `roomSelector = [[assetlocation:roomName1], [assetlocation:hardRoom1, assetlocation:hardRoom2], [assetlocation:loot1]]`
 
@@ -21,14 +27,14 @@ Example B: 75% chance of entrance_1
 In Example A there is a single list with 3 items so the odds of any item being picked is 1/3. In Example B there are two lists. So first a coin is flipped to pick one of the lists, then a random item from the chosen list is picked.
 
 Back to the room sets themselves. The selectors for the basic and advanced dungeons are:
-    • basicEntrances: There is one of these at the start of each dungeon. These have special requirements which will be discussed later.
-    • basicFourways: Connectors between 4 rooms.
-    • basicThreeways: Connectors between 3 rooms.
-    • basicHallways: Straight connectors between 2 rooms.
-    • basicCorners: Corner connectors between 2 rooms.
-    • basicEnds: Rooms that have no exits other than the way a player enters.
-    • advanced (Entrances/Fourways/Threeways/Hallways/Corners/Ends): Same as above.
-    • advancedLarge: a larger room that only spawns in advanced dungeons.
+ * basicEntrances: There is one of these at the start of each dungeon. These have special requirements which will be discussed later.
+ * basicFourways: Connectors between 4 rooms.
+ * basicThreeways: Connectors between 3 rooms.
+ * basicHallways: Straight connectors between 2 rooms.
+ * basicCorners: Corner connectors between 2 rooms.
+ * basicEnds: Rooms that have no exits other than the way a player enters.
+ * advanced (Entrances/Fourways/Threeways/Hallways/Corners/Ends): Same as above.
+ * advancedLarge: a larger room that only spawns in advanced dungeons.
 
 If you want your custom rooms to appear in the basic or advanced dungeons then you should add or remove rooms from the [roomsTier1] or [roomsTier2] selectors. Be mindful of how the rooms are weighted. Otherwise if you are making an entirely custom dungeon then you will want to make a new theme. (It is possible to completely customize the basic and advanced dungeons by replacing every default room too!)
 
@@ -62,3 +68,20 @@ The theme selectors are the same as the selectors from the tiered dungeons, just
 
 # Designing New Rooms
 
+The dungeon logic makes several assumptions about the room structures that you must obey for your room to work correctly. First and foremost all rooms (except large rooms) must be exactly 16x16 blocks. (And they will be built chunk aligned.) It used to be required for the rooms to be exactly 13 blocks tall but now rooms can be any height as long as the doorways are 5 blocks up from the bottom. Many rooms are still 13 blocks tall.
+
+If you are building a custom theme then you can be flexible about the doorway requirements as long as you are consistent with every room in your entire room set. Remember that rooms can be rotated.
+
+## Generic Rules and the basic_template
+
+The best way to convey the requirements of room building is through pictures and an example room. The base rooms provided by DimDungeons have an unused template room for exactly this purpose: **dimdungeons:basic_template**. It is recommended that you create a new superflat world and load this structure as your first step towards building new rooms.
+
+To use KubeJS, the following file-path is required:
+`.minecraft/kubejs/data/nameofpackage/nameofstruct.nbt -> nameofpackage:nameofstruct`
+
+![image](https://user-images.githubusercontent.com/4514349/236085264-e36a445b-9392-4a85-becf-9135f465ba76.png)
+_Template Room: Doors should remain where they are placed here, which is in the center of the chunk. To make other room shapes besides a 4-way intersection these doors can be walled off. The map on the roof is made out of red concrete and is visible if the player uses a vanilla blank map!_
+
+## Entrance Rooms
+
+Entrance rooms have the most specific requirements. First, there must be a return portal and it must be at a very specific position in the structure. This is to ensure there is a return portal available for the player so they do not get stuck in the dimension. The portal location is relative to the structure block location as seen in the image.
