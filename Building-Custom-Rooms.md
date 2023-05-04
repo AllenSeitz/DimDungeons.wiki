@@ -173,18 +173,18 @@ It is possible to use a larger structure as the only ‘room’ in a dungeon. Th
 
 More space is added to the positive X and Z directions. The theme config needs to be defined as follows:
 
-> #Settings for Boss Theme
-> [dungeonThemeN]
->     themeEntrancesN = [["package:bossroom"]]
->     themeFourwaysN = [["package:emptyzero"]]
->     themeThreewaysN = [["package:emptyzero"]]
->     themeHallwaysN = [["package:emptyzero"]]
->     themeCornersN = [["package:emptyzero"]]
->     themeEndsN = [["package:emptyzero"]]
->     themeEnemySet1_N = []
->     themeEnemySet2_N = []
->     themeEnemyHealthScalingN = 1.0
->     themeDungeonSizeN = 0
+` #Settings for Boss Theme
+ [dungeonThemeN]
+     themeEntrancesN = [["package:bossroom"]]
+     themeFourwaysN = [["package:emptyzero"]]
+     themeThreewaysN = [["package:emptyzero"]]
+     themeHallwaysN = [["package:emptyzero"]]
+     themeCornersN = [["package:emptyzero"]]
+     themeEndsN = [["package:emptyzero"]]
+     themeEnemySet1_N = []
+     themeEnemySet2_N = []
+     themeEnemyHealthScalingN = 1.0
+     themeDungeonSizeN = 0`
 
 Where emptyzero is a blank 0x0x0 structure. It is recommended to place walls on the edge of the structure to prevent players from falling off into the void.
 
