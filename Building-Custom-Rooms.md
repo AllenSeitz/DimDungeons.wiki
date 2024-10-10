@@ -181,10 +181,10 @@ More space is added to the positive X and Z directions. The theme config needs t
 `themeHallwaysN = [["dimdungeons:roomair"]]`<br>
 `themeCornersN = [["dimdungeons:roomair"]]`<br>
 `themeEndsN = [["dimdungeons:roomair"]]`<br>
-`themeEnemySet1_N = []`<br>
-`themeEnemySet2_N = []`<br>
+`themeEnemySet1_N = ["minecraft:skeleton"]`<br>
+`themeEnemySet2_N = ["minecraft:skeleton"]`<br>
 `themeEnemyHealthScalingN = 1.0`<br>
-`themeDungeonSizeN = 0`<br>
+`themeDungeonSizeN = 1`<br>
 
 Where "dimdungeons:roomair" is a blank 0x0x0 structure. (It already exists in most versions of this mod.) It is recommended to place walls on the edge of the structure to prevent players from falling off into the void.
 
