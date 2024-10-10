@@ -175,18 +175,26 @@ More space is added to the positive X and Z directions. The theme config needs t
 
 `#Settings for Boss Theme`<br>
 `[dungeonThemeN]`<br>
-`themeEntrancesN = [["package:bossroom"]]`<br>
-`themeFourwaysN = [["package:emptyzero"]]`<br>
-`themeThreewaysN = [["package:emptyzero"]]`<br>
-`themeHallwaysN = [["package:emptyzero"]]`<br>
-`themeCornersN = [["package:emptyzero"]]`<br>
-`themeEndsN = [["package:emptyzero"]]`<br>
+`themeEntrancesN = [["dimdungeons:roomair"]]`<br>
+`themeFourwaysN = [["dimdungeons:roomair"]]`<br>
+`themeThreewaysN = [["dimdungeons:roomair"]]`<br>
+`themeHallwaysN = [["dimdungeons:roomair"]]`<br>
+`themeCornersN = [["dimdungeons:roomair"]]`<br>
+`themeEndsN = [["dimdungeons:roomair"]]`<br>
 `themeEnemySet1_N = []`<br>
 `themeEnemySet2_N = []`<br>
 `themeEnemyHealthScalingN = 1.0`<br>
 `themeDungeonSizeN = 0`<br>
 
-Where emptyzero is a blank 0x0x0 structure. It is recommended to place walls on the edge of the structure to prevent players from falling off into the void.
+Where "dimdungeons:roomair" is a blank 0x0x0 structure. (It already exists in most versions of this mod.) It is recommended to place walls on the edge of the structure to prevent players from falling off into the void.
+
+Notice how the door awkwardly appears in the middle of the room. I'm sorry, but the door cannot be moved. This is a limitation that you will have to work around. Someday I hope to have better support for large rooms and unusual entrances.
+
+Here is a picture of how to save a large entrance, and how it looks in game.
+
+![image](https://github.com/user-attachments/assets/d97cc1ac-229b-4ed2-9907-6f9c9f1390c1)
+
+![image](https://github.com/user-attachments/assets/3b6b714a-468b-4e83-be38-08ea5e2c121b)
 
 ## Tall Rooms
 
